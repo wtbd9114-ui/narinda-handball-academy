@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#070b14">
+  <meta name="description" content="Narinda Handball Academy — Animated 3D Handball Arena, Crowd & Floodlights, Bangla/English Toggle, Live Match Ticker, Player Comparison & Sound FX.">
+  <title>Narinda Handball Academy | Ultimate 3D Arena</title>
+  <meta name="claude:search" content="Handball academy website with match fixtures, squad list with filters, player comparison and coach profiles. Dark red and gold sports theme with English and Bangla toggle.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="night">
+  <div id="scrollProgress" class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- TOP BAR WITH LANGUAGE, THEME & SOUND CONTROLS -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-motto">
+        <span class="pulse-dot">◆</span>
+        <span data-i18n="motto">Train hard. Play fearless. Win as one.</span>
+      </div>
+      <div class="top-controls">
+        <a class="login-btn" href="login.html" data-i18n="nav_login">Login</a>
+        <button id="langToggle" class="util-btn" type="button" title="Switch language">বাংলা</button>
+        <button id="soundToggle" class="util-btn" type="button" aria-pressed="false" title="Toggle sound effects">🔇 Sound Off</button>
+        <div class="theme-pills" role="group" aria-label="Stadium Theme">
+          <button type="button" class="theme-dot active" data-theme-set="night" title="Night Stadium" style="--dot:#e11d48"></button>
+          <button type="button" class="theme-dot" data-theme-set="gold" title="Gold Championship" style="--dot:#fbbf24"></button>
+          <button type="button" class="theme-dot" data-theme-set="electric" title="Electric Blue" style="--dot:#38bdf8"></button>
+        </div>
+        <div class="social-links" aria-label="Social media links">
+          <a id="fbLink" class="social-link" href="https://www.facebook.com/share/1A3KHvmnSV/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8.2h
